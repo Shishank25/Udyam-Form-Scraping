@@ -1,0 +1,93 @@
+[
+  {
+    "step": 1,
+    "id": "ctl00_ContentPlaceHolder1_txtadharno",
+    "name": "aadhaarNumber",
+    "label": "1. Aadhaar Number/ आधार संख्या",
+    "type": "text",
+    "placeholder": "Your Aadhaar No",
+    "required": true,
+    "maxlength": 12,
+    "pattern": "^[0-9]{12}$"
+  },
+  {
+    "step": 1,
+    "id": "ctl00_ContentPlaceHolder1_txtownername",
+    "name": "aadhaarName",
+    "label": "Name as per Aadhaar",
+    "type": "text",
+    "placeholder": "Name as per Aadhaar",
+    "required": true,
+    "maxlength": 100
+  },
+  {
+    "step": 1,
+    "id": "ctl00_ContentPlaceHolder1_chkDecarationA",
+    "name": "declarationA",
+    "label": "Declaration acceptance (Aadhaar)",
+    "type": "checkbox",
+    "required": true
+  },
+  {
+    "step": 1,
+    "id": "ctl00_ContentPlaceHolder1_btnValidateAadhaar",
+    "name": "submitAadhaar",
+    "label": "Validate & Generate OTP",
+    "type": "submit"
+  },
+  {
+    "step": 2,
+    "id": "ctl00_ContentPlaceHolder1_txtPanNo",
+    "name": "panNumber",
+    "label": "PAN Number",
+    "type": "text",
+    "placeholder": "Enter PAN Number",
+    "required": true,
+    "maxlength": 10,
+    "pattern": "^[A-Za-z]{5}[0-9]{4}[A-Za-z]{1}$"
+  },
+  {
+    "step": 2,
+    "id": "ctl00_ContentPlaceHolder1_txtNameAsPerPan",
+    "name": "panName",
+    "label": "Name as per PAN",
+    "type": "text",
+    "placeholder": "Name as per PAN",
+    "required": true,
+    "maxlength": 100
+  },
+  {
+    "step": 2,
+    "id": "ctl00_ContentPlaceHolder1_ddlOrgType",
+    "name": "orgType",
+    "label": "Type of Organisation",
+    "type": "select",
+    "required": true,
+    "options": [
+      "Proprietorship",
+      "Partnership",
+      "Private Limited Company",
+      "Public Limited Company",
+      "Limited Liability Partnership",
+      "Co-operative",
+      "Trust",
+      "Society",
+      "Other"
+    ]
+  },
+  {
+    "step": 2,
+    "id": "ctl00_ContentPlaceHolder1_chkDecarationP",
+    "name": "declarationP",
+    "label": "Declaration acceptance (PAN)",
+    "type": "checkbox",
+    "required": true
+  },
+  {
+    "step": 2,
+    "id": "ctl00_ContentPlaceHolder1_btnValidatePAN",
+    "name": "submitPAN",
+    "label": "Validate PAN",
+    "type": "submit"
+  }
+]
